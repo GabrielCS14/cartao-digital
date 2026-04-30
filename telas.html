@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Cartão Digital</title>
+
+  <link rel="stylesheet" href="telas.css">
+</head>
+
+<body>
+
+  <!-- TELA 1 -->
+
+  <div id="tela1" class="tela">
+
+    <div class="card">
+
+      <h1>Cartão de Identificação</h1>
+
+      <div class="info">
+        <h2>Gabriel Carneiro Simão</h2>
+
+        <p><strong>Matrícula:</strong> 25109025</p>
+        <p><strong>Unidade:</strong> Bonsucesso</p>
+        <p><strong>Turno:</strong> Manhã</p>
+      </div>
+
+      <button onclick="irParaSobre()" class="btn-primary">
+        VER SOBRE
+      </button>
+
+      <button onclick="irParaTela2()" class="btn-primary">
+        IR PARA TELA 2
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- SOBRE MIM -->
+
+  <div id="sobre" class="tela hidden">
+
+    <div class="card">
+
+      <h1>Sobre Mim</h1>
+
+      <div class="info sobre">
+        <p>Olá! Meu nome é Gabriel Carneiro Simão.</p>
+
+        <p>
+          Sou estudante de Análise e Desenvolvimento de Sistemas
+          na UNISUAM.
+        </p>
+
+        <p>
+          Este é o meu cartão digital feito com HTML, CSS e JavaScript.
+        </p>
+      </div>
+
+      <button onclick="voltarParaHome()" class="btn-secondary">
+        ← VOLTAR
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- TELA 2 -->
+
+  <div id="tela2" class="tela hidden">
+
+    <div class="card">
+
+      <h1>MUDAR COR</h1>
+
+      <div class="rgb-area">
+
+        <div class="range-group">
+          <label class="r">R</label>
+          <input type="range" id="red" min="0" max="255" value="0">
+        </div>
+
+        <div class="range-group">
+          <label class="g">G</label>
+          <input type="range" id="green" min="0" max="255" value="0">
+        </div>
+
+        <div class="range-group">
+          <label class="b">B</label>
+          <input type="range" id="blue" min="0" max="255" value="255">
+        </div>
+
+      </div>
+
+      <button id="btn1" class="btn-primary" onclick="mudarCorBotao()">
+        BOTÃO 1
+      </button>
+
+      <button class="btn-primary" onclick="mudarFundoTela()">
+        BOTÃO 2
+      </button>
+
+      <button onclick="voltarParaHome()" class="btn-secondary">
+        ← VOLTAR
+      </button>
+
+    </div>
+
+  </div>
+
+  <script src="telas.js"></script>
+
+</body>
+</html>

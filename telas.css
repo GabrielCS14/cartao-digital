@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #000000, #001a4d);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  color: #ffffff;
+}
+
+.tela {
+  width: 100%;
+  max-width: 420px;
+  background: #111111;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 176, 255, 0.2);
+  overflow: hidden;
+  border: 3px solid #00b0ff;
+  transition: all 0.4s ease;
+}
+
+.card {
+  padding: 35px 25px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 1.8rem;
+  color: #00b0ff;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.info {
+  margin-bottom: 35px;
+}
+
+.info h2 {
+  font-size: 1.7rem;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+.info p {
+  font-size: 1.1rem;
+  margin: 14px 0;
+  color: #cccccc;
+}
+
+.info strong {
+  color: #00b0ff;
+}
+
+.sobre {
+  line-height: 1.8;
+}
+
+button {
+  display: inline-block;
+  width: 100%;
+  padding: 16px;
+  font-size: 1rem;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 12px;
+  letter-spacing: 1px;
+}
+
+.btn-primary {
+  background: #0066ff;
+  color: white;
+  box-shadow: 0 0 15px rgba(0, 102, 255, 0.5);
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  background: #0080ff;
+}
+
+.btn-secondary {
+  background: #333333;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background: #555555;
+  transform: translateY(-3px);
+}
+
+.hidden {
+  display: none;
+}
+
+/* TELA 2 */
+
+.rgb-area {
+  margin: 30px 0;
+}
+
+.range-group {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.range-group label {
+  font-size: 1.3rem;
+  font-weight: bold;
+  width: 25px;
+}
+
+.r {
+  color: red;
+}
+
+.g {
+  color: lime;
+}
+
+.b {
+  color: #0066ff;
+}
+
+input[type="range"] {
+  flex: 1;
+  appearance: none;
+  height: 6px;
+  border-radius: 10px;
+  background: #333;
+  outline: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #00b0ff;
+  cursor: pointer;
+  box-shadow: 0 0 10px #00b0ff;
+}
